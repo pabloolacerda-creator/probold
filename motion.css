@@ -16,7 +16,7 @@ body{overflow-x:clip}
 /* título: 44 cubo girando + 30 neon acendendo. Sem movimento, aparecem as três palavras na frase */
 .trio b{font-weight:inherit;color:var(--accent)}
 .vivo .trio{display:grid;font-size:1.42em;line-height:1.1;margin-top:.02em;perspective:7em;perspective-origin:30% 50%}
-.trio .face{grid-area:1/1;justify-self:start;position:relative;color:#5e2f33;white-space:nowrap;padding:.02em .06em .2em 0;backface-visibility:hidden;visibility:hidden}
+.trio .face{grid-area:1/1;justify-self:start;position:relative;color:var(--accent);white-space:nowrap;padding:.02em .06em .2em 0;backface-visibility:hidden;visibility:hidden}
 .trio .face.frente{visibility:visible}
 .trio .luz{position:absolute;inset:0;padding:inherit;color:#fff;opacity:0;
   text-shadow:0 0 .03em var(--accent),0 0 .1em var(--accent),0 0 .26em var(--accent),0 0 .5em rgba(255,106,77,.6)}
