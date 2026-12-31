@@ -3,16 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Probold Marketing Digital — Estratégia, Criatividade, Tecnologia e Resultados</title>
-  <meta name="description" content="A Probold Marketing Digital ajuda empresas a se posicionarem melhor, unindo estratégia, criatividade e tecnologia: social media, tráfego pago, design e captação de conteúdo.">
+  <title>Agência de marketing digital em Cuiabá e VG | Probold</title>
+  <meta name="description" content="Agência em Cuiabá e Várzea Grande que une estratégia, criatividade e tecnologia: social media, tráfego pago, design e captação de conteúdo.">
   <link rel="icon" type="image/png" href="assets/logo-probold.png">
   <meta property="og:title" content="Probold Marketing Digital">
   <meta property="og:description" content="Marketing que transforma ideias em presença, conexão e negócios.">
   <meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta property="og:url" content="https://pabloolacerda-creator.github.io/probold/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://pabloolacerda-creator.github.io/probold/assets/og-probold.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pablo Lacerda, da Probold Marketing Digital, ao lado da frase Marketing que transforma ideias em presença, conexão e negócios">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pabloolacerda-creator.github.io/probold/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://pabloolacerda-creator.github.io/probold/#empresa", "name": "Probold Marketing Digital", "url": "https://pabloolacerda-creator.github.io/probold/", "logo": "https://pabloolacerda-creator.github.io/probold/assets/logo-probold.png", "image": "https://pabloolacerda-creator.github.io/probold/assets/og-probold.jpg", "description": "Agência em Cuiabá e Várzea Grande que une estratégia, criatividade e tecnologia: social media, tráfego pago, design e captação de conteúdo.", "telephone": "+55 65 99282-2259", "email": "pabloolacerda@gmail.com", "founder": {"@type": "Person", "name": "Pablo Lacerda"}, "areaServed": ["Cuiabá", "Várzea Grande"], "sameAs": ["https://instagram.com/proboldmd"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Estratégia e Marketing"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social Media"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Design"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tráfego Pago"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Captação de Conteúdo"}}]}</script>
+  <link rel="preload" href="assets/fontes/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fontes/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>/* segura o título até o movimento carregar; se falhar, aparece em 2 s */
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { const r = document.documentElement; r.classList.add('antes'); setTimeout(() => r.classList.remove('antes'), 2000); }
+  </script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="motion.css?v=3">
 </head>
 <body>
 
@@ -38,12 +50,11 @@
 
   <!-- ===== HERO ===== -->
   <header class="hero">
+    <div class="vazado" aria-hidden="true" data-lado="-.35">PROBOLD</div>
     <div class="heroin">
       <div>
-        <h1>Marketing que transforma ideias em
-          <span class="fw fw-a" data-float>presença</span>,
-          <span class="fw fw-b" data-float>conexão</span> e
-          <span class="fw fw-c" data-float>negócios</span>.
+        <h1 data-sobe>Marketing que transforma ideias em
+          <span class="trio" data-cubo><b>presença</b>, <b>conexão</b> e <b>negócios</b>.</span>
         </h1>
         <p class="sub">Unimos estratégia, criatividade e tecnologia para levar sua marca muito além de uma simples publicação nas redes.</p>
         <div class="cta">
@@ -53,21 +64,26 @@
           </a>
           <a class="btn ghost lg" href="#servicos">Ver serviços</a>
         </div>
-        <p class="pillars">Estratégia · Criatividade · Tecnologia · Resultados</p>
       </div>
-      <figure class="photo">
-        <img src="assets/pablo-estudio.jpg" width="896" height="1152" alt="Pablo Lacerda, fundador da Probold Marketing Digital, sorrindo e apontando para o lado em estúdio">
-        <figcaption><strong>Pablo Lacerda</strong><span>Fundador da Probold</span></figcaption>
+      <figure class="photo" data-inclina>
+        <div class="janela"><img data-dentro src="assets/pablo-estudio.webp" fetchpriority="high" width="896" height="1152" alt="Pablo Lacerda, fundador da Probold Marketing Digital, sorrindo e apontando para o lado em estúdio"></div>
+        <figcaption data-par=".07"><strong>Pablo Lacerda</strong><span>Fundador da Probold</span></figcaption>
       </figure>
     </div>
   </header>
 
+  <!-- ===== PILARES (43 letreiro, ligado à rolagem) ===== -->
+  <div class="faixa">
+    <p class="so-leitor">Estratégia, criatividade, tecnologia e resultados.</p>
+    <div class="fita" aria-hidden="true" data-fita="-1"><span>Estratégia<i></i>Criatividade<i></i>Tecnologia<i></i>Resultados<i></i></span></div>
+  </div>
+
   <!-- ===== SOBRE ===== -->
   <section id="sobre">
     <div class="wrap">
-      <div class="panel surface reveal">
-        <h2>Posicionamos sua empresa <span class="mark">do jeito certo.</span></h2>
-        <p class="lead">A Probold Marketing Digital nasceu para ajudar empresas a se posicionarem melhor. Unimos estratégia, criatividade e tecnologia para desenvolver soluções que vão muito além de uma simples publicação nas redes sociais.</p>
+      <div class="sobre">
+        <h2 data-sobe>Posicionamos sua empresa <span class="mark">do jeito certo.</span></h2>
+        <p class="lead grande" data-acende>A Probold Marketing Digital nasceu para ajudar empresas a se posicionarem melhor. Unimos estratégia, criatividade e tecnologia para desenvolver soluções que vão muito além de uma simples publicação nas redes sociais.</p>
       </div>
     </div>
   </section>
@@ -75,70 +91,60 @@
   <!-- ===== SERVIÇOS ===== -->
   <section id="servicos" class="soft">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <h2>Serviços sob medida pro seu negócio</h2>
+      <div class="sec-head">
+        <h2 data-sobe>Serviços sob medida pro seu negócio</h2>
         <p>Da estratégia à execução — tudo o que sua marca precisa pra aparecer, conectar e vender.</p>
       </div>
-      <div class="grid">
-
-        <div class="card reveal">
-          <div class="cbg" style="background-image:url('assets/servicos/estrategia.jpg')"></div>
-          <div class="cov"></div>
-          <div class="cin">
-            <div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="M11 13 L20 4 M16 4 h4 v4"/></svg></div>
-            <div><h3>Estratégia &amp; Marketing</h3><p>Planejamento de comunicação e ações de marketing alinhadas aos objetivos de cada negócio.</p></div>
-          </div>
+    </div>
+    <div class="palco" id="palco"><div class="palco-fixo">
+      <article class="sv">
+        <div class="sv-num" aria-hidden="true">01</div>
+        <div class="sv-in">
+          <div class="sv-txt"><h3>Estratégia &amp; Marketing</h3><p>Planejamento de comunicação e ações de marketing alinhadas aos objetivos de cada negócio.</p></div>
+          <div class="sv-foto"><div class="janela"><img src="assets/servicos/estrategia.jpg" alt="Notebook com gráficos de desempenho na tela" loading="lazy"></div><div class="sv-obj"><svg aria-hidden="true" viewBox="0 0 24 24"><circle pathLength="1" cx="11" cy="13" r="8"/><circle pathLength="1" cx="11" cy="13" r="4"/><path pathLength="1" d="M11 13 L20 4 M16 4 h4 v4"/></svg></div></div>
         </div>
-
-        <div class="card reveal">
-          <div class="cbg" style="background-image:url('assets/servicos/social.jpg')"></div>
-          <div class="cov"></div>
-          <div class="cin">
-            <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6 a2 2 0 0 1 2-2 h9 a2 2 0 0 1 2 2 v5 a2 2 0 0 1-2 2 H9 l-4 3 v-3 H6 a2 2 0 0 1-2-2 z"/><path d="M8 8 h6 M8 10.5 h4"/></svg></div>
-            <div><h3>Social Media</h3><p>Gestão de redes sociais, planejamento de conteúdo, posts, Reels, Stories e campanhas.</p></div>
-          </div>
+      </article>
+      <article class="sv">
+        <div class="sv-num" aria-hidden="true">02</div>
+        <div class="sv-in">
+          <div class="sv-txt"><h3>Social Media</h3><p>Gestão de redes sociais, planejamento de conteúdo, posts, Reels, Stories e campanhas.</p></div>
+          <div class="sv-foto"><div class="janela"><img src="assets/servicos/social.jpg" alt="Ícone do Instagram em 3D" loading="lazy"></div><div class="sv-obj"><svg aria-hidden="true" viewBox="0 0 24 24"><path pathLength="1" d="M4 6 a2 2 0 0 1 2-2 h9 a2 2 0 0 1 2 2 v5 a2 2 0 0 1-2 2 H9 l-4 3 v-3 H6 a2 2 0 0 1-2-2 z"/><path pathLength="1" d="M8 8 h6 M8 10.5 h4"/></svg></div></div>
         </div>
-
-        <div class="card reveal">
-          <div class="cbg" style="background-image:url('assets/servicos/design.jpg')"></div>
-          <div class="cov"></div>
-          <div class="cin">
-            <div class="ic coral"><svg viewBox="0 0 24 24"><path d="M15 4 l5 5 L9 20 l-5 1 1-5 z"/><path d="M13.5 6.5 l4 4"/></svg></div>
-            <div><h3>Design</h3><p>Materiais gráficos e comunicação visual para fortalecer a sua marca.</p></div>
-          </div>
+      </article>
+      <article class="sv">
+        <div class="sv-num" aria-hidden="true">03</div>
+        <div class="sv-in">
+          <div class="sv-txt"><h3>Design</h3><p>Materiais gráficos e comunicação visual para fortalecer a sua marca.</p></div>
+          <div class="sv-foto"><div class="janela"><img src="assets/servicos/design.jpg" alt="Tablet com ícones de programas de design ao lado de um teclado" loading="lazy"></div><div class="sv-obj"><svg aria-hidden="true" viewBox="0 0 24 24"><path pathLength="1" d="M15 4 l5 5 L9 20 l-5 1 1-5 z"/><path pathLength="1" d="M13.5 6.5 l4 4"/></svg></div></div>
         </div>
-
-        <div class="card reveal">
-          <div class="cbg" style="background-image:url('assets/servicos/trafego.jpg')"></div>
-          <div class="cov"></div>
-          <div class="cin">
-            <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 18 L9 12 l4 3 L20 6"/><path d="M15 6 h5 v5"/></svg></div>
-            <div><h3>Tráfego Pago</h3><p>Campanhas estratégicas em Meta Ads, focadas em alcance, reconhecimento, leads e vendas.</p></div>
-          </div>
+      </article>
+      <article class="sv">
+        <div class="sv-num" aria-hidden="true">04</div>
+        <div class="sv-in">
+          <div class="sv-txt"><h3>Tráfego Pago</h3><p>Campanhas estratégicas em Meta Ads, focadas em alcance, reconhecimento, leads e vendas.</p></div>
+          <div class="sv-foto"><div class="janela"><img src="assets/servicos/trafego.jpg" alt="Painel com gráficos de acompanhamento de campanha" loading="lazy"></div><div class="sv-obj"><svg aria-hidden="true" viewBox="0 0 24 24"><path pathLength="1" d="M4 18 L9 12 l4 3 L20 6"/><path pathLength="1" d="M15 6 h5 v5"/></svg></div></div>
         </div>
-
-        <div class="card reveal">
-          <div class="cbg" style="background-image:url('assets/servicos/captacao.jpg')"></div>
-          <div class="cov"></div>
-          <div class="cin">
-            <div class="ic coral"><svg viewBox="0 0 24 24"><path d="M4 8 a2 2 0 0 1 2-2 h2 l1.5-2 h5 L18 6 a2 2 0 0 1 2 2 v9 a2 2 0 0 1-2 2 H6 a2 2 0 0 1-2-2 z"/><circle cx="12" cy="13" r="3.2"/></svg></div>
-            <div><h3>Captação de Conteúdo</h3><p>Produção de fotos, vídeos, Reels e materiais digitais com qualidade profissional.</p></div>
-          </div>
+      </article>
+      <article class="sv">
+        <div class="sv-num" aria-hidden="true">05</div>
+        <div class="sv-in">
+          <div class="sv-txt"><h3>Captação de Conteúdo</h3><p>Produção de fotos, vídeos, Reels e materiais digitais com qualidade profissional.</p></div>
+          <div class="sv-foto"><div class="janela"><img src="assets/servicos/captacao.jpg" alt="Câmera fotográfica profissional com lentes" loading="lazy"></div><div class="sv-obj"><svg aria-hidden="true" viewBox="0 0 24 24"><path pathLength="1" d="M4 8 a2 2 0 0 1 2-2 h2 l1.5-2 h5 L18 6 a2 2 0 0 1 2 2 v9 a2 2 0 0 1-2 2 H6 a2 2 0 0 1-2-2 z"/><circle pathLength="1" cx="12" cy="13" r="3.2"/></svg></div></div>
         </div>
-
-        <a class="card join reveal" href="#contato">
-          <div class="jin"><h3>Precisa de algo específico?</h3><p>Fale com a gente →</p></div>
-        </a>
-
-      </div>
+      </article>
+      <div class="passos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div></div>
+    <div class="wrap">
+      <a class="outro" href="#contato"><strong>Precisa de algo específico?</strong><span>Fale com a gente →</span></a>
     </div>
   </section>
 
   <!-- ===== PROPÓSITO ===== -->
   <section id="proposito">
     <div class="wrap">
-      <div class="panel violet reveal">
-        <h2>Toda empresa tem algo <span class="accent">valioso</span> a oferecer.</h2>
+      <div class="panel violet" data-cresce>
+        <div class="aneis" aria-hidden="true" data-par="-.12"></div>
+        <h2 data-sobe>Toda empresa tem algo <span class="accent">valioso</span> a oferecer.</h2>
         <p class="lead">Nosso papel é transformar esse valor em uma comunicação clara, profissional e estratégica — fazendo com que as pessoas certas conheçam a marca, entendam sua proposta e tenham motivos para escolher seus produtos ou serviços.</p>
       </div>
     </div>
@@ -146,19 +152,22 @@
 
   <!-- ===== PARCEIROS ===== -->
   <section id="parceiros" class="soft">
-    <div class="wrap reveal">
-      <h2>Quem já joga com a gente</h2>
-      <div class="chips">
-        <span>Emika</span><span>Caldemat</span><span>IBAA</span><span>Chefão</span><span>Tank Norte</span><span>Clássica</span><span>IPB</span>
-      </div>
+    <div class="wrap">
+      <h2 data-sobe>Quem já joga com a gente</h2>
+      <p class="so-leitor">Emika, Caldemat, IBAA, Chefão, Tank Norte, Clássica, IPB.</p>
+    </div>
+    <div class="fitas" aria-hidden="true">
+      <div class="fita" data-fita="-1"><span>Emika<i></i>Caldemat<i></i>IBAA<i></i>Chefão<i></i>Tank Norte<i></i>Clássica<i></i>IPB<i></i></span></div>
+      <div class="fita contorno" data-fita="1"><span>Chefão<i></i>Tank Norte<i></i>Clássica<i></i>IPB<i></i>Emika<i></i>Caldemat<i></i>IBAA<i></i></span></div>
     </div>
   </section>
 
   <!-- ===== CTA FINAL ===== -->
   <section id="contato" class="final">
     <div class="wrap">
-      <div class="panel reveal">
-        <h2>Vamos colocar sua marca na frente das pessoas certas?</h2>
+      <div class="panel" data-cresce>
+        <div class="aneis" aria-hidden="true" data-par="-.12"></div>
+        <h2 data-sobe>Vamos colocar sua marca na frente das pessoas certas?</h2>
         <a class="btn coral lg" href="https://wa.me/5565992822259?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Probold." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-1-.3-1.6-.6-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2 .6.5 1.1.8 1.4.9.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.1z"/></svg>
           Falar no WhatsApp
@@ -188,35 +197,8 @@
       links.classList.remove('open');
       btn.setAttribute('aria-expanded', 'false');
     }));
-
-    // split floating words into per-letter spans
-    document.querySelectorAll('[data-float]').forEach(word => {
-      const text = word.textContent;
-      word.textContent = '';
-      word.setAttribute('role', 'text');
-      word.setAttribute('aria-label', text);
-      [...text].forEach((ch, i) => {
-        const s = document.createElement('span');
-        s.className = 'fl';
-        s.setAttribute('aria-hidden', 'true');
-        s.textContent = ch;
-        s.style.setProperty('--d', (-i * 0.12).toFixed(2) + 's');
-        word.appendChild(s);
-      });
-    });
-
-    // scroll reveal (skipped under reduced motion)
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduce && 'IntersectionObserver' in window) {
-      document.body.classList.add('reveal-on');
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach(e => {
-          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-    }
   </script>
+  <script src="motion.js?v=3"></script>
 
 </body>
 </html>
