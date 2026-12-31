@@ -36,7 +36,7 @@
   const partida = () => requestAnimationFrame(() => { raiz.classList.add('pronto'); $$('[data-sobe]').forEach(e => io.observe(e)); $$('[data-cubo]').forEach(t => t.comeca()); });
   Promise.race([document.fonts ? document.fonts.ready : 0, new Promise(r => setTimeout(r, 900))]).then(partida);
 
-  /* ---- título: 44 cubo girando e 31 brilho em cada palavra ---- */
+  /* ---- título: 44 cubo girando e 30 neon em cada palavra ---- */
   $$('[data-cubo]').forEach(trio => {
     const nomes = [...trio.querySelectorAll('b')].map(b => b.textContent);
     const leitor = novo('so-leitor'); leitor.textContent = trio.textContent.trim();
@@ -47,19 +47,20 @@
     trio.replaceChildren(leitor, ...faces);
     const GIRO = { duration: 750, easing: 'cubic-bezier(.65,0,.35,1)' }, lado = g => `translateZ(-.62em) rotateX(${g}deg) translateZ(.62em)`;
     let i = 0, visivel = true, parado = false;
-    const brilha = f => f.lastElementChild.animate([{ backgroundPosition: '100% 0' }, { backgroundPosition: '0% 0' }], { duration: 1000, delay: 120, easing: 'ease-in-out' });
-    const entra = f => { f.classList.add('frente'); return f.animate([{ transform: lado(-90) }, { transform: lado(0) }], GIRO).finished.then(() => brilha(f), () => {}); };
+    // apagada, falha uma vez e firma acesa (menos de 3 piscadas por segundo)
+    const acende = f => { const luz = f.lastElementChild; luz.style.opacity = 1; luz.animate([[0, 0], [.8, .06], [.8, .19], [0, .2], [0, .46], [.7, .47], [1, 1]].map(([opacity, offset]) => ({ opacity, offset })), { duration: 900 }); };
+    const entra = f => { f.classList.add('frente'); return f.animate([{ transform: lado(-90) }, { transform: lado(0) }], GIRO).finished.then(() => acende(f), () => {}); };
     function gira() {
       if (!visivel || parado || document.hidden) return;
       const sai = faces[i]; i = (i + 1) % faces.length;
-      sai.animate([{ transform: lado(0) }, { transform: lado(90) }], GIRO).finished.then(() => sai.classList.remove('frente'), () => {});
+      sai.animate([{ transform: lado(0) }, { transform: lado(90) }], GIRO).finished.then(() => { sai.classList.remove('frente'); sai.lastElementChild.style.opacity = 0; }, () => {});
       entra(faces[i]);
     }
     new IntersectionObserver(es => { visivel = es[0].isIntersecting; }).observe(trio);
     trio.addEventListener('pointerenter', e => { parado = e.pointerType === 'mouse'; });
     trio.addEventListener('pointerleave', () => { parado = false; });
     faces[0].classList.add('frente'); faces[0].style.opacity = 0;
-    trio.comeca = () => { setTimeout(() => { faces[0].style.opacity = ''; entra(faces[0]); setInterval(gira, 2600); }, 380); };
+    trio.comeca = () => { setTimeout(() => { faces[0].style.opacity = ''; entra(faces[0]); setInterval(gira, 3300); }, 380); };
   });
 
   /* ---- medidas: feitas uma vez, sem as transformações ---- */

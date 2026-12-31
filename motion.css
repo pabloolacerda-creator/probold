@@ -13,13 +13,13 @@ body{overflow-x:clip}
 .vivo .pl>span{transform:translateY(125%)}
 .vivo .on .pl>span{transform:none;transition:transform .8s var(--sai) calc(var(--i)*55ms)}
 
-/* título: 44 cubo girando + 31 brilho. Sem movimento, aparecem as três palavras na frase */
+/* título: 44 cubo girando + 30 neon acendendo. Sem movimento, aparecem as três palavras na frase */
 .trio b{font-weight:inherit;color:var(--accent)}
 .vivo .trio{display:grid;font-size:1.42em;line-height:1.1;margin-top:.02em;perspective:7em;perspective-origin:30% 50%}
-.trio .face{grid-area:1/1;justify-self:start;position:relative;color:var(--accent);white-space:nowrap;padding:.02em .06em .2em 0;backface-visibility:hidden;visibility:hidden}
+.trio .face{grid-area:1/1;justify-self:start;position:relative;color:#5e2f33;white-space:nowrap;padding:.02em .06em .2em 0;backface-visibility:hidden;visibility:hidden}
 .trio .face.frente{visibility:visible}
-.trio .luz{position:absolute;inset:0;padding:inherit;color:transparent;-webkit-background-clip:text;background-clip:text;
-  background-image:linear-gradient(105deg,transparent 42%,#fff 50%,transparent 58%);background-size:300% 100%;background-position:100% 0;background-repeat:no-repeat}
+.trio .luz{position:absolute;inset:0;padding:inherit;color:#fff;opacity:0;
+  text-shadow:0 0 .03em var(--accent),0 0 .1em var(--accent),0 0 .26em var(--accent),0 0 .5em rgba(255,106,77,.6)}
 
 /* hero em planos */
 .vazado{position:absolute;z-index:0;left:0;bottom:-.16em;font:900 clamp(120px,23vw,360px)/1 "Unbounded","Unbounded reserva",sans-serif;letter-spacing:-.04em;white-space:nowrap;color:#130f20;user-select:none;pointer-events:none}
